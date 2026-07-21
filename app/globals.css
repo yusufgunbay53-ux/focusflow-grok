@@ -1,19 +1,32 @@
-@tailwind base;
-@tailwind components;
-@tailwind utilities;
+@import "tailwindcss";
+
+:root {
+  --background: #0b111e;
+  --foreground: #ededed;
+}
 
 body {
-  background-color: #0b111e;
-  color: #e0f2fe;
+  background: #0b111e;
+  color: #ededed;
+  font-family: var(--font-geist-sans);
 }
 
 .glass {
-  background: rgba(11, 17, 30, 0.8);
-  backdrop-filter: blur(12px);
-  border: 1px solid rgba(0, 210, 255, 0.1);
+  background: rgba(11, 17, 30, 0.85);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(0, 210, 255, 0.15);
+}
+
+.neon-blue {
+  color: #00d2ff;
+  text-shadow: 0 0 15px #00d2ff;
+}
+
+.card-hover {
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 }
 
 .card-hover:hover {
-  transform: translateY(-2px);
-  box-shadow: 0 10px 15px -3px rgb(0 210 255 / 0.1), 0 4px 6px -4px rgb(0 210 255 / 0.1);
+  transform: translateY(-4px);
+  box-shadow: 0 25px 50px -12px rgb(0 0 0 / 0.4);
 }
